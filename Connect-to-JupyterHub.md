@@ -15,5 +15,3 @@ You can create a new session from the server's kernelspec by:
 4. Select your server
 
 https://github.com/microsoft/vscode-jupyter-hub/assets/1948812/01bdcee1-8b55-4bf5-9448-dc52c9209bfe
-
-<video src="https://github.com/microsoft/vscode-jupyter-hub/assets/1948812/01bdcee1-8b55-4bf5-9448-dc52c9209bfe" autoplay loop controls muted width="600px" title="Connect to JupyterHub from VS Code"></video>
