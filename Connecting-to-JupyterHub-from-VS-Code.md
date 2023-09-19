@@ -4,7 +4,8 @@ Note: You will need your username and password/[API token](https://github.com/mi
 
 When staring JupyterHub servers, be sure to:
 1. Allow all origins (i.e. ensure the setting `c.Spawner.args = ['--NotebookApp.allow_origin=*']` is initialized in the JupyterHub config)   
-    This allows the server to be accessed extrenally.
+    This allows the server to be accessed externally.   
+    See here for more information on [configuring JupyterHub](https://jupyterhub.readthedocs.io/en/stable/tutorial/getting-started/config-basics.html).
 
 Once connected, all active Jupyter sessions will appear on this list.
 
