@@ -15,4 +15,4 @@ You can create a new session from the server's kernelspec by:
 3. Choose `Existing JupyterHub Server...`
 4. Select your server
 
-https://github.com/microsoft/vscode-jupyter-hub/assets/1948812/01bdcee1-8b55-4bf5-9448-dc52c9209bfe
+![jupyterHubPreview](https://github.com/microsoft/vscode-jupyter-hub/assets/1948812/0fadd80c-3455-4408-8be9-8c6441809654)
