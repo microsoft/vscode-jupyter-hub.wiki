@@ -1,6 +1,6 @@
 The `Existing JupyterHub Server...` category lists remote JupyterHub servers previously connected. You can also use this option to connect to an existing JupyterHub server, for example `http://<ip-address>:<port>/` and past it in the `Enter the URL of the running JupyterHub Server...` option to connect to the remote JupyterHub server and executed code against your notebook using that server.
 
-Note: You will need your username and password/API token to authenticate against the JuptyerHub server.
+Note: You will need your username and password/[API token](https://github.com/microsoft/vscode-jupyter-hub/wiki/Logging-in-with-Username-and-API-token) to authenticate against the JuptyerHub server.
 
 When staring JupyterHub servers, be sure to:
 1. Allow all origins (i.e. ensure the setting `c.Spawner.args = ['--NotebookApp.allow_origin=*']` is initialized in the JupyterHub config)   
