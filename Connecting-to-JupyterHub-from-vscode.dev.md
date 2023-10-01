@@ -9,7 +9,10 @@ c.Spawner.args = [f'--NotebookApp.allow_origin={origin}']
 c.JupyterHub.tornado_settings = {
     'headers': {
         'Access-Control-Allow-Origin': origin,
-        'Access-Control-Allow-Private-Network': 'true',
+        'Access-Control-Allow-Private-Network': 'true', 
     },
 }
 ```
+
+### Note: 
+`'Access-Control-Allow-Private-Network': 'true'` is required only if JupyterHub is running on your local machine
