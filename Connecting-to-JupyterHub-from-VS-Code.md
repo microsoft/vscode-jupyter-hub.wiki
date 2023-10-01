@@ -2,10 +2,21 @@ The `Existing JupyterHub Server...` category lists remote [JupyterHub servers](h
 
 Note: You will need your username and password/[API token](https://github.com/microsoft/vscode-jupyter-hub/wiki/Logging-in-with-Username-and-API-token) to authenticate against the JuptyerHub server.
 
-When staring JupyterHub servers, be sure to:
-1. Allow all origins in the config, which allows the Jupyter server to be accessed externally  
-    Ensure the setting `c.Spawner.args = ['--NotebookApp.allow_origin=*']` is initialized in the [JupyterHub config](https://jupyterhub.readthedocs.io/en/stable/tutorial/getting-started/config-basics.html).     
-    See here for more information on [configuring JupyterHub](https://jupyterhub.readthedocs.io/en/stable/tutorial/getting-started/config-basics.html).
+When staring JupyterHub servers, be sure to add the following configuration settings into the JupyterHub config file:
+```jsonc
+origin = '*'
+c.Spawner.args = [f'--NotebookApp.allow_origin={origin}']
+c.JupyterHub.tornado_settings = {
+    'headers': {
+        'Access-Control-Allow-Origin': origin,
+        'Access-Control-Allow-Private-Network': 'true', 
+    },
+}
+```
+For more information on this check the following links:  
+* [Connecting-to-JupyterHub-from-vscode.dev](https://github.com/microsoft/vscode-jupyter-hub/wiki/Connecting-to-JupyterHub-from-vscode.dev)  
+* [JupyterHub Configuration](https://jupyterhub.readthedocs.io/en/stable/tutorial/getting-started/config-basics.html)
+
 
 Once connected, all Jupyter KernelSpecs and active Jupyter sessions will appear on this list.
 
